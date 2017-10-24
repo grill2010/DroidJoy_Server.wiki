@@ -1,0 +1,24 @@
+# Frequently asked questions
+
+### Does DroidJoy work on Xbox, PlayStation or Nintendo Switch?
+
+Unfortunately no!
+
+DroidJoy works now only on Windows PCs and you have to install the DroidJoy Server on your PC in order to communicate with your operating system. Consoles are closed sources and the do not allow to communicate with them in a way to emulate a gamepad. I've already put a lot of effort in creating DroidJoy and I even tried to communicate with a console over a _RemotePlay_ protocol. Andy help in regarding this issue would be highly appreciated.
+
+### Why does my game not detect the virtual gamepad of DroidJoy?
+
+Most likely because it just supports XInput gamepads. Fortunately DroidJoy is finally able to emulate XInput gamepads out of the box. Just navigate to the specific "_Gamepad_" Tab and check the "_XInput_" checkbox. Don't forget to click "_Save Config_" afterwards.
+
+### What is the difference between the Lite and the Full version of the DroidJoy app?
+
+The Lite version contains ads which must be viewed to unlock certain features and the customize functionality is not available for free. Beside these limitations the lite version contains all features of the full version and you can use it without any time limitation.
+
+The Full version is not available for free but it includes all features and no ads are included. You only have to purchase it one time and you can install it on all your Android devices. If you want to support me I really appreciate a nice review in the Store.
+
+### I have a problem with DroidJoy or I have a feature request, can I contact you?
+
+Of course!
+
+Don't hesitate to contact me at any time at <a href="mailto:f.grill160@gmail.com">f.grill160@gmail.com</a>. I will try to reply as soon as possible.
+
