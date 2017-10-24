@@ -24,11 +24,11 @@ To control the virtual gamepads you have to download the Android DroidJoy Client
 
 There are basically two gamepad types available at the market which are DInput and XInput devices. DInput devices are generic gamepads which has to be calibrated in the game before you can use them. XInput devices are basically XBox 360 gamepads which do not need to be calibrated.
 
-Modern games and nearly all games on Steam just support XInput devices which means they do not recognize any other gamepads like DInput devices. With the new DroidJoy Server you are now finally able to emulate XInput gamepads out of the box. Just go to the specific "_Gamepad_" Tab and check the "_XInput_" checkbox.
+Modern games and nearly all games on Steam just support XInput devices which means they do not recognize any other gamepads like DInput devices. With the new DroidJoy Server you are now finally able to emulate XInput gamepads out of the box. Just go to the specific "_Gamepad_" Tab and check the "_XInput_" checkbox. Don't forget to click "_Save Config_" afterwards.
 
 ![Activate XInput](https://raw.githubusercontent.com/grill2010/grill2010.github.io/master/images/droidJoy/help/server_xinput.jpg)
 
-Please note: for the XInput emulation you need the latest [Windows XBox 360 driver](https://www.microsoft.com/accessories/en-gb/d/xbox-360-controller-for-windows). If you are using Windows 8 or any newer Windows version this driver is already included in your OS. Otherwise you have to download the newest driver from the official Windows homepage and install it on your PC. Don't forget to click "_Save Config_" afterwards.
+Please note: for the XInput emulation you need the latest [Windows XBox 360 driver](https://www.microsoft.com/accessories/en-gb/d/xbox-360-controller-for-windows). If you are using Windows 8 or any newer Windows version this driver is already included in your OS. Otherwise you have to download the newest driver from the official Windows homepage and install it on your PC.
 
 ## Game support
 
