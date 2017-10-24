@@ -20,5 +20,5 @@ The Full version is not available for free but it includes all features and no a
 
 Of course!
 
-Don't hesitate to contact me at any time at <a href="mailto:f.grill160@gmail.com">f.grill160@gmail.com</a>. I will try to reply as soon as possible.
+Don't hesitate to contact me at any time at <a href="mailto:f.grill160@gmail.com">f.grill160@gmail.com</a> or at the DroidJoy [Facebook](https://www.facebook.com/DroidJoy/) page. I will try to reply as soon as possible.
 
