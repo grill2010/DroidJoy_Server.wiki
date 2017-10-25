@@ -16,6 +16,12 @@ The Lite version contains ads which must be viewed to unlock certain features an
 
 The Full version is not available for free but it includes all features and no ads are included. You only have to purchase it one time and you can install it on all your Android devices. If you want to support me I really appreciate a nice review in the Store.
 
+### What is the point of DroidJoy? It will never be as good as a real Gamepad!
+
+The intention of DroidJoy was never to replace a real gamepad. It doesn't matter how good or how beautiful you design a virtual controller app on a Smartphone, it will never be able to replace a real gamepad. However, the goal of DroidJoy is it to offer the best virtual gamepad experience you can achieve and to use it as an additional tool beside real gamepads.
+
+Just imagine, you have one gamepads at home and a friend is coming over. You want to play some multiplayer games and use your projector in your living room. Wouldn't it be inconvenient for your friend if he has to use your Keyboard as input device? Not to mention if your girlfriend also wants to join the game. I always try to improve the user experience of DroidJoy so if you ever have some problems or if you are missing a special kind of feature don't hesitate to contact me.
+
 ### I have a problem with DroidJoy or I have a feature request, can I contact you?
 
 Of course!
