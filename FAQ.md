@@ -4,7 +4,7 @@
 
 Unfortunately no!
 
-DroidJoy works now only on Windows PCs and you have to install the DroidJoy Server on your PC in order to communicate with your operating system. Consoles are closed sources and they do not allow to communicate with them in a way to emulate a gamepad. I've already put a lot of effort in creating DroidJoy and I even tried to communicate with a console over a _RemotePlay_ protocol but it just takes too much effort for one single person. Andy help in regarding this issue would be highly appreciated.
+DroidJoy works now only on Windows PCs and you have to install the DroidJoy Server on your PC in order to communicate with your operating system. Consoles are closed sources and they do not allow to communicate with them in a way to emulate a gamepad. I've already put a lot of effort in creating DroidJoy and I even tried to communicate with a console over a _RemotePlay_ protocol but it just takes too much effort for one single person. Any help in regarding this issue would be highly appreciated.
 
 ### Why does my game not detect the virtual gamepad of DroidJoy?
 
