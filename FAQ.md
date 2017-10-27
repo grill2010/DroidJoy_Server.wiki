@@ -3,10 +3,10 @@
 1. [Does DroidJoy work on Xbox, PlayStation or Nintendo Switch?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#1-does-droidjoy-work-on-xbox-playstation-or-nintendo-switch)
 2. [Why does my game not detect the virtual gamepad of DroidJoy?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#2-why-does-my-game-not-detect-the-virtual-gamepad-of-droidjoy)
 3. [Which games are supported?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#3-which-games-are-supported)
-4. [I can't connect more than one Smartphone with the DroidJoy server, what can I do?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#4-i-cant-connect-more-than-one-smartphone-with-the-droidjoy-server-what-can-i-do)
+4. [I can't connect more than one Smartphone with the DroidJoy Server, what can I do?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#4-i-cant-connect-more-than-one-smartphone-with-the-droidjoy-server-what-can-i-do)
 5. [What is the difference between the Lite and the Full version of the DroidJoy app?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#5-what-is-the-difference-between-the-lite-and-the-full-version-of-the-droidjoy-app)
 6. [What other possibilities to I have to establish a connection beside WiFi?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#6-what-other-possibilities-to-i-have-to-establish-a-connection-beside-wifi)
-7. [I can't establish a connection to the DroidJoy server, what can I do?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#7-i-cant-establish-a-connection-to-the-droidjoy-server-what-can-i-do)
+7. [I can't establish a connection to the DroidJoy Server, what can I do?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#7-i-cant-establish-a-connection-to-the-droidjoy-server-what-can-i-do)
 8. [What is the point of DroidJoy? It will never be as good as a real Gamepad!](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#8-what-is-the-point-of-droidjoy-it-will-never-be-as-good-as-a-real-gamepad)
 9. [I have a problem with DroidJoy or I have a feature request, can I contact you?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#9-i-have-a-problem-with-droidjoy-or-i-have-a-feature-request-can-i-contact-you)
 
@@ -26,11 +26,11 @@ In general, all games which either supports DInput or XInput gamepads.
 
 Please note: DInput gamepads must be calibrated with the game you want to play and not every game supports both types.
 
-### 4. I can't connect more than one Smartphone with the DroidJoy server, what can I do?
+### 4. I can't connect more than one Smartphone with the DroidJoy Server, what can I do?
 
 You have most likely just configured one virtual gamepad. If you want to connect a second Smartphone navigate to another "_Gamepad Tab_" and check the "Plugged" checkbox. Don't forget to click "_Save Config_" afterwards. The maximum amount of gamepads which can be configured are four.
 
-In general, you have to configure the same amount of gamepads as the amount of Smartphones which would like to establish a connection to the DroidJoy server.
+In general, you have to configure the same amount of gamepads as the amount of Smartphones which would like to establish a connection to the DroidJoy Server.
 
 ### 5. What is the difference between the Lite and the Full version of the DroidJoy app?
 
@@ -40,15 +40,15 @@ The Full version is not available for free but it includes all features and no a
 
 ### 6. What other possibilities to I have to establish a connection beside WiFi?
 
-If you don't have any WiFi network available at home, you can also establish a connection via Bluetooth. Please be sure that there are many Bluetooth vendors and not all of them are supported by the DroidJoy server. If the _Bluetooth_ label in the DroidJoy server _Home_ Tab is showing **Availabe** then Bluetooth is supported on your PC. If not, it means that Bluetooth is not enabled or it is not supported on your PC.
+If you don't have any WiFi network available at home, you can also establish a connection via Bluetooth. Please be sure that there are many Bluetooth vendors and not all of them are supported by the DroidJoy Server. If the _Bluetooth_ label in the DroidJoy Server _Home_ Tab is showing **Availabe** then Bluetooth is supported on your PC. If not, it means that Bluetooth is not enabled or it is not supported on your PC.
 
-You also have the possibility to create a WiFi hotspot with your Smartphone and connect your PC with it. Restart your DroidJoy server and you should be able to establish a connection.
+You also have the possibility to create a WiFi hotspot with your Smartphone and connect your PC with it. Restart your DroidJoy Server and you should be able to establish a connection.
 
-### 7. I can't establish a connection to the DroidJoy server, what can I do?
+### 7. I can't establish a connection to the DroidJoy Server, what can I do?
 
 If your are using WiFi to establish a connection, be sure that your Smartphone and your PC are both registered in the same WiFi network. If they are, be sure that your Antivirus program or your firewall is not blocking the connection attempts.
 
-Restart the DroidJoy server and the DroidJoy app and try it again. If you are still not able to establish a connection feel free to contact me.
+Restart the DroidJoy Server and the DroidJoy app and try it again. If you are still not able to establish a connection feel free to contact me.
 
 ### 8. What is the point of DroidJoy? It will never be as good as a real Gamepad!
 
