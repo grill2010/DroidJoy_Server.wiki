@@ -46,7 +46,7 @@ You also have the possibility to create a WiFi hotspot with your Smartphone and 
 
 ### 7. I can't establish a connection to the DroidJoy server, what can I do?
 
-If your are using WiFi to establish a connection, be sure that your Smartphone and your PC are both registered in the same WiFi network. If they are, be sure that your AntiVirus program or your firewall is not blocking the connection attempts.
+If your are using WiFi to establish a connection, be sure that your Smartphone and your PC are both registered in the same WiFi network. If they are, be sure that your Antivirus program or your firewall is not blocking the connection attempts.
 
 Restart the DroidJoy server and the DroidJoy app and try it again. If you are still not able to establish a connection feel free to contact me.
 
