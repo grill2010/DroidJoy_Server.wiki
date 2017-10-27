@@ -13,11 +13,11 @@ To control the virtual gamepads you have to download the Android DroidJoy Client
 
 * Windows Vista or newer
 * [Windows Xbox 360 driver](https://www.microsoft.com/accessories/en-gb/d/xbox-360-controller-for-windows) (already included on Windows 8 or newer)
-* Administrator permissions to install server
+* Administrator permissions to install Server
 
 ### Recommendations
 
-* Administrator permissions to start server (possible without, but not all features will work)
+* Administrator permissions to start Server (possible without, but not all features will work)
 * Remove any other Software which uses drivers like vJoy or ScpVbus to avoid conflicts
 
 ## Gamepad types
