@@ -8,7 +8,13 @@ DroidJoy works now only on Windows PCs and you have to install the DroidJoy Serv
 
 ### Why does my game not detect the virtual gamepad of DroidJoy?
 
-Most likely because it just supports XInput gamepads. Fortunately DroidJoy is finally able to emulate XInput gamepads out of the box. Just navigate to the specific "_Gamepad_" Tab and check the "_XInput_" checkbox. Don't forget to click "_Save Config_" afterwards.
+Most likely because it just supports XInput gamepads. Fortunately DroidJoy is finally able to emulate XInput gamepads out of the box. Just navigate to the specific "_Gamepad Tab_" and check the "_XInput_" checkbox. Don't forget to click "_Save Config_" afterwards.
+
+### I can't connect more than one Smartphone with the DroidJoy server, what can I do?
+
+You have most likely just configured one virtual gamepad. If you want to connect a second Smartphone navigate to another "_Gamepad Tab_" and check the "Plugged" checkbox. Don't forget to click "_Save Config_" afterwards.
+
+In general, you have to configure the same amount of gamepads as the amount of Smartphones which would like to establish a connection to the DroidJoy server.
 
 ### What is the difference between the Lite and the Full version of the DroidJoy app?
 
