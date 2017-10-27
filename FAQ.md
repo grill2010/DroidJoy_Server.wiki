@@ -1,5 +1,7 @@
 # Frequently asked questions
 
+1. [Does DroidJoy work on Xbox, PlayStation or Nintendo Switch?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#1-does-droidjoy-work-on-xbox-playstation-or-nintendo-switch)
+
 ### 1. Does DroidJoy work on Xbox, PlayStation or Nintendo Switch?
 
 Unfortunately no!
