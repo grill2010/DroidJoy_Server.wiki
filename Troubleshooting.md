@@ -1,12 +1,12 @@
 # Troubleshooting
 
-1. [Firewall]()
-2. [Antivirus program]()
-3. [Network]()
-4. [Bluetooth]()
-5. [DroidJoy Server]()
-6. [Game support]()
-7. [Others]()
+1. [Firewall](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#1-firewall)
+2. [Antivirus program](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#2-antivirus-program)
+3. [Network](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#3-network)
+4. [Bluetooth](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#4-bluetooth)
+5. [DroidJoy Server](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#5-droidjoy-server)
+6. [Game support](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#6-game-support)
+7. [Others](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#7-others)
 
 ### 1. Firewall
 
