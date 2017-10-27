@@ -24,7 +24,7 @@ The Full version is not available for free but it includes all features and no a
 
 ### 5. What other possibilities to I have to establish a connection beside WiFi!
 
-If you don't have any WiFi network available at home, you can also establish a connection via Bluetooth. Please be sure that there are many Bluetooth vendors and not all of them are supported by the DroidJoy server. If the _Bluetooth_ label in the DroidJoy server _Home_ Tab is showing **Availabe** then Bluetooth is supported on your PC. If not it means that Bluetooth is not enabled or it is not supported on your PC.
+If you don't have any WiFi network available at home, you can also establish a connection via Bluetooth. Please be sure that there are many Bluetooth vendors and not all of them are supported by the DroidJoy server. If the _Bluetooth_ label in the DroidJoy server _Home_ Tab is showing **Availabe** then Bluetooth is supported on your PC. If not, it means that Bluetooth is not enabled or it is not supported on your PC.
 
 You also have the possibility to create a WiFi hotspot with your Smartphone and connect your PC with it. Restart your DroidJoy server and you should be able to establish a connection.
 
