@@ -5,7 +5,7 @@
 3. [Which games are supported?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#3-which-games-are-supported)
 4. [I can't connect more than one Smartphone with the DroidJoy server, what can I do?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#4-i-cant-connect-more-than-one-smartphone-with-the-droidjoy-server-what-can-i-do)
 5. [What is the difference between the Lite and the Full version of the DroidJoy app?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#5-what-is-the-difference-between-the-lite-and-the-full-version-of-the-droidjoy-app)
-6. [6. What other possibilities to I have to establish a connection beside WiFi?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#6-what-other-possibilities-to-i-have-to-establish-a-connection-beside-wifi)
+6. [What other possibilities to I have to establish a connection beside WiFi?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#6-what-other-possibilities-to-i-have-to-establish-a-connection-beside-wifi)
 7. [I can't establish a connection to the DroidJoy server, what can I do?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#7-i-cant-establish-a-connection-to-the-droidjoy-server-what-can-i-do)
 8. [What is the point of DroidJoy? It will never be as good as a real Gamepad!](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#8-what-is-the-point-of-droidjoy-it-will-never-be-as-good-as-a-real-gamepad)
 9. [I have a problem with DroidJoy or I have a feature request, can I contact you?](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ#9-i-have-a-problem-with-droidjoy-or-i-have-a-feature-request-can-i-contact-you)
