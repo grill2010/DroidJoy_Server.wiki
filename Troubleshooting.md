@@ -42,7 +42,7 @@ If your game is not supporting XInput devices and you have to use the standard D
 
 ### 7. Others
 
-If you still have any problems, please feel free to contact me at f.grill160@gmail.com. I will do my best to help you with your problem.
+If you still have any problems, please feel free to contact me at <a href="mailto:f.grill160@gmail.com">f.grill160@gmail.com</a>. I will do my best to help you with your problem.
 
 
 
