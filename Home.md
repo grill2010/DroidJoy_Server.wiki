@@ -41,6 +41,7 @@ The new DroidJoy Server 2.0.0 is able to emulate XInput and DInput gamepads. Whi
 ## Help
 
 * [FAQ](https://github.com/grill2010/DroidJoy_Server/wiki/FAQ)
+* [Troubleshooting](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting)
 
 ## Contact
 
