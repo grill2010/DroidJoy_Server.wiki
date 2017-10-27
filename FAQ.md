@@ -1,34 +1,34 @@
 # Frequently asked questions
 
-### Does DroidJoy work on Xbox, PlayStation or Nintendo Switch?
+### 1. Does DroidJoy work on Xbox, PlayStation or Nintendo Switch?
 
 Unfortunately no!
 
 DroidJoy works now only on Windows PCs and you have to install the DroidJoy Server on your PC in order to communicate with your operating system. Consoles are closed sources and they do not allow to communicate with them in a way to emulate a gamepad. I've already put a lot of effort in creating DroidJoy and I even tried to communicate with a console over a _RemotePlay_ protocol but it just takes too much effort for one single person. Any help in regarding this issue would be highly appreciated.
 
-### Why does my game not detect the virtual gamepad of DroidJoy?
+### 2. Why does my game not detect the virtual gamepad of DroidJoy?
 
 Most likely because it just supports XInput gamepads. Fortunately DroidJoy is finally able to emulate XInput gamepads out of the box. Just navigate to the specific "_Gamepad Tab_" and check the "_XInput_" checkbox. Don't forget to click "_Save Config_" afterwards.
 
-### I can't connect more than one Smartphone with the DroidJoy server, what can I do?
+### 3. I can't connect more than one Smartphone with the DroidJoy server, what can I do?
 
 You have most likely just configured one virtual gamepad. If you want to connect a second Smartphone navigate to another "_Gamepad Tab_" and check the "Plugged" checkbox. Don't forget to click "_Save Config_" afterwards.
 
 In general, you have to configure the same amount of gamepads as the amount of Smartphones which would like to establish a connection to the DroidJoy server.
 
-### What is the difference between the Lite and the Full version of the DroidJoy app?
+### 4. What is the difference between the Lite and the Full version of the DroidJoy app?
 
 The Lite version contains ads which must be viewed to unlock certain features and the customize functionality is not available for free. Beside these limitations the lite version contains all features of the full version and you can use it without any time limitation.
 
 The Full version is not available for free but it includes all features and no ads are included. You only have to purchase it one time and you can install it on all your Android devices. If you want to support me I really appreciate a nice review in the Store.
 
-### What is the point of DroidJoy? It will never be as good as a real Gamepad!
+### 5. What is the point of DroidJoy? It will never be as good as a real Gamepad!
 
 The intention of DroidJoy was never to replace a real gamepad. It doesn't matter how good or how beautiful you design a virtual controller app on a Smartphone, it will never be able to replace a real gamepad. However, the goal of DroidJoy is it to offer the best virtual gamepad experience you can achieve and to use it as an additional tool beside real gamepads.
 
 Just imagine, you have one gamepads at home and a friend is coming over. You want to play some multiplayer games and you would like to use your projector in your living room. Wouldn't it be inconvenient for your friend if he has to use your Keyboard as input device? Not to mention if your girlfriend also wants to join the game. I always try to improve the user experience of DroidJoy so if you ever have some problems or if you are missing a special kind of feature don't hesitate to contact me.
 
-### I have a problem with DroidJoy or I have a feature request, can I contact you?
+### 6. I have a problem with DroidJoy or I have a feature request, can I contact you?
 
 Of course!
 
