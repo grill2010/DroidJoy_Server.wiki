@@ -1,6 +1,6 @@
 # Welcome to the DroidJoy Server wiki!
 
-The **DroidJoy Server** is an application for Windows Vista or higher. You can emulate **DInput** and **XInput** gamepads with this Server.
+The **DroidJoy Server** is an application for Windows 7 or higher. You can emulate **DInput** and **XInput** gamepads with this Server.
 
 To control the virtual gamepads you have to download the Android DroidJoy Client. It is available for Android 5.0. and higher. There are currently two versions available, a free lite version with limited features and a fully functional promo version:
 
@@ -11,7 +11,7 @@ To control the virtual gamepads you have to download the Android DroidJoy Client
 
 ### Requiremnts
 
-* Windows Vista or newer
+* Windows 7 or newer
 * [Windows Xbox 360 driver](https://www.microsoft.com/accessories/en-gb/d/xbox-360-controller-for-windows) (already included on Windows 8 or newer)
 * Administrator permissions to install Server
 
