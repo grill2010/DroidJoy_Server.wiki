@@ -10,7 +10,7 @@
 
 ### 1. Firewall
 
-The most common reason for connection problems is the firewall. To enable an interference-free communication you have to make an exception for the DroidJoy Server in your firewall and restart the Server afterwards. Furthermore be sure that port **4268** and **4269** are open. If you are using Bluetooth to establish a connection, be sure that your PC is discoverable.
+The most common reason for connection problems is the firewall. To enable an interference-free communication you have to make an exception for the DroidJoy Server in your firewall and restart the Server afterwards. Furthermore be sure that port **4268** and **4269** are open. If you are using Bluetooth to establish a connection, be sure that your PC is set to visible.
 
 ### 2. Antivirus program
 
@@ -28,7 +28,7 @@ If you have some problems with your WiFi and your Bluetooth you can either creat
 
 The DroidJoy Sever is using an API from [32feet](https://github.com/inthehand/32feet) to enable Bluetooth communication. Unfortunately, there are several Bluetooth vendors on the market and not all of them are supported by the API. If the DroidJoy Server will not be accessible via Bluetooth, it will be shown in the DroidJoy Server _Home Tab_.
 
-Please be sure that you have enabled Bluetooth on your PC and check if your PC is discoverable.
+Please be sure that you have enabled Bluetooth on your PC and check if your PC is set to visible.
 
 ### 5. DroidJoy Server
 
