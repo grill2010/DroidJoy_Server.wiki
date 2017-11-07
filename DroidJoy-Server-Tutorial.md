@@ -24,7 +24,7 @@ You can disable the virtual XInput driver called ScpVbus by navigating to the Ho
 
 ![Disable XInput driver](https://raw.githubusercontent.com/grill2010/grill2010.github.io/master/images/droidJoy/help/disable_xinput.jpg)
 
-After you've uninstalled the XInput feature you are not able to emulate XInput gamepads anymore. It is not recommended, use this uninstalling feature only if you have some serious problems on your PC. In order to finish the uninstalling process you have to restart your PC. If the XInput driver is not installed you will see an "**_Install_**" button instead of the "**_Uninstall_**" button.
+After you've uninstalled the XInput feature you are not able to emulate XInput gamepads anymore. It is not recommended, use this uninstalling feature only if you have some serious problems with this driver on your PC. In order to finish the uninstalling process you have to restart your PC. If the XInput driver is not installed you will see an "**_Install_**" button instead of the "**_Uninstall_**" button.
 
 ## I have problems with the virtual DInput driver, can I disable it?
 
