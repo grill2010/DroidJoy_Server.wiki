@@ -42,15 +42,15 @@ The new DroidJoy Server 2.0.0 is able to emulate XInput and DInput gamepads. Whi
 
 #### Inroduction
 
-<a href="https://www.youtube.com/watch?v=5UrqE3iMEOs" target="_blank" title="click to watch the video"><img src="http://img.youtube.com/vi/5UrqE3iMEOs/maxresdefault.jpg" alt="DroidJoy Server" width="280" height="180" border="10" /></a>
+<a href="https://www.youtube.com/watch?v=5UrqE3iMEOs" target="_blank" title="click to watch the video"><img src="http://img.youtube.com/vi/5UrqE3iMEOs/maxresdefault.jpg" alt="DroidJoy Server" width="280" height="180" border="10"/></a>
 
 #### How to install the DroidJoy Server
 
-<a href="https://www.youtube.com/watch?v=jCHxhcYih1Y" target="_blank" title="click to watch the video"><img src="http://img.youtube.com/vi/jCHxhcYih1Y/maxresdefault.jpg" alt="DroidJoy Server" width="280" height="180" border="10" /></a>
+<a href="https://www.youtube.com/watch?v=jCHxhcYih1Y" target="_blank" title="click to watch the video"><img src="http://img.youtube.com/vi/jCHxhcYih1Y/maxresdefault.jpg" alt="DroidJoy Server" width="280" height="180" border="10"/></a>
 
 #### How to emulate a XInput Gamepad on your PC
 
-<a href="https://www.youtube.com/watch?v=k6hMcCrqm_s" target="_blank" title="click to watch the video"><img src="http://img.youtube.com/vi/k6hMcCrqm_s/maxresdefault.jpg" alt="DroidJoy Server" width="280" height="180" border="10" /></a>
+<a href="https://www.youtube.com/watch?v=k6hMcCrqm_s" target="_blank" title="click to watch the video"><img src="http://img.youtube.com/vi/k6hMcCrqm_s/maxresdefault.jpg" alt="DroidJoy Server" width="280" height="180" border="10"/></a>
 
 ## Help
 
