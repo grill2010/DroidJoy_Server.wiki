@@ -2,6 +2,12 @@
 
 The DroidJoy Server is a program which can be installed on Windows 7 and above. The Server communicates with two open source drivers called [vJoy](http://vjoystick.sourceforge.net/site/) and [ScpVbus](https://github.com/shauleiz/ScpVBus). These two drivers are able to emulate DInput and XInput gamepads. In order to control these virtual gamepads you have to install the DroidJoy App on your Smartphone. The DroidJoy Server is able to handle up to 4 Clients.
 
+## How can I enable XInput emulation for a virtual gamepad?
+
+Just navigate to the specific "_**Gamepad**_" Tab (1-4), select the "_Plugged_" and the "_XInput_" checkbox (checkbox "_Plugged_" is selected by default for Gamepad 1). Don't forget to click "_Save Config_" afterwards.
+
+![Enable XInput emulation](https://raw.githubusercontent.com/grill2010/grill2010.github.io/master/images/droidJoy/help/enable_xinput.jpg)
+
 ## I have problems with the virtual XInput device, can I disable this driver?
 
 You can disable the virtual XInput driver called ScpVbus by navigating to the Home Tab and click the "**_Uninstall_**" button in the XInput section.
