@@ -8,6 +8,16 @@ Just navigate to the specific "_**Gamepad**_" Tab (1-4), select the "_Plugged_" 
 
 ![Enable XInput emulation](https://raw.githubusercontent.com/grill2010/grill2010.github.io/master/images/droidJoy/help/enable_xinput.jpg)
 
+## How can I change the Ports of the DroidJoy server?
+
+Navigate to to "**_Home_**" Tab, click "**_Edit Settings_**". You can change the Broadcast Port and the Connection Port to any number between **1024** and **49151**. Click "**_Save_**" and restart the DroidJoy Server for the changes to take effect. Don#t forget to change the Ports in the DroidJoy App as well. You won\'t be able to establish a connection if the Ports do not match.
+
+## How can I change the button mapping?
+
+Just navigate to the specific "_**Gamepad**_" Tab (1-4) and select the menu next to the button you want to edit. Please note, if you have enabled the XInput mode button 13-14 doesn't have an effect. This means if you have configured one of these two buttons in XInput mode and you press one of them, nothing will happen.
+
+![Disable XInput driver](https://raw.githubusercontent.com/grill2010/grill2010.github.io/master/images/droidJoy/help/button_mapping.jpg)
+
 ## I have problems with the virtual XInput device, can I disable this driver?
 
 You can disable the virtual XInput driver called ScpVbus by navigating to the Home Tab and click the "**_Uninstall_**" button in the XInput section.
