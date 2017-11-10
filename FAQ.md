@@ -20,7 +20,7 @@ DroidJoy works now only on Windows PCs and you have to install the DroidJoy serv
 
 Most likely because it just supports XInput gamepads. Fortunately DroidJoy is finally able to emulate XInput gamepads out of the box. Just navigate to the specific "_Gamepad Tab_" and check the "_XInput_" checkbox. Don't forget to click "_Save Config_" afterwards.
 
-Furthermore, be sure you have started the DroidJoy server before you have started your game or emulator. It could be that they do not recognize gamepads that have been plugged in during their runtime. Simply restart your game if you have plugged in an additional virtual gamepad which you intend to use within the game or emulator.
+Furthermore, be sure the DroidJoy server is running when you start your game or emulator. The game may not recognize gamepads which are plugged in during its runtime. In this case, simply restart your game.
 
 ### 3. Which games are supported?
 
