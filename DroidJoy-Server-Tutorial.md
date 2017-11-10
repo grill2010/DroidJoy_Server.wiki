@@ -1,6 +1,6 @@
-# DroidJoy Server Tutorial
+# DroidJoy server Tutorial
 
-The DroidJoy Server is a program which can be installed on Windows 7 and above. The Server communicates with two open source drivers called [vJoy](http://vjoystick.sourceforge.net/site/) and [ScpVbus](https://github.com/shauleiz/ScpVBus). These two drivers are able to emulate DInput and XInput gamepads. In order to control these virtual gamepads you have to install the DroidJoy App on your Smartphone. The DroidJoy Server is able to handle up to 4 Clients.
+The DroidJoy server is a program which can be installed on Windows 7 and above. The server communicates with two open source drivers called [vJoy](http://vjoystick.sourceforge.net/site/) and [ScpVbus](https://github.com/shauleiz/ScpVBus). These two drivers are able to emulate DInput and XInput gamepads. In order to control these virtual gamepads you have to install the DroidJoy App on your Smartphone. The DroidJoy server is able to handle up to 4 Clients.
 
 ## How can I enable XInput emulation for a virtual gamepad?
 
@@ -10,7 +10,7 @@ Just navigate to the specific "_**Gamepad**_" Tab (1-4), select the "_Plugged_" 
 
 ## How can I change the Ports of the DroidJoy server?
 
-Navigate to to "**_Home_**" Tab, click "**_Edit Settings_**". You can change the Broadcast Port and the Connection Port to any number between **1024** and **49151**. Click "**_Save_**" and restart the DroidJoy Server for the changes to take effect. Don#t forget to change the Ports in the DroidJoy App as well. You won\'t be able to establish a connection if the Ports do not match.
+Navigate to to "**_Home_**" Tab, click "**_Edit Settings_**". You can change the Broadcast Port and the Connection Port to any number between **1024** and **49151**. Click "**_Save_**" and restart the DroidJoy server for the changes to take effect. Don#t forget to change the Ports in the DroidJoy App as well. You won\'t be able to establish a connection if the Ports do not match.
 
 ## How can I change the button mapping?
 
@@ -28,6 +28,6 @@ After you've uninstalled the XInput feature you are not able to emulate XInput g
 
 ## I have problems with the virtual DInput driver, can I disable it?
 
-You cannot disable the virtual DInput driver directly in the DroidJoy Server but you can disable it manually. Be sure you've stopped the running DroidJoy Server instance. Navigate to the Windows "_**Device Manager**_" and expand the "_**Human Interface Devices**_" branch. Right click on _**vJoy Device**_ and click disable.
+You cannot disable the virtual DInput driver directly in the DroidJoy server but you can disable it manually. Be sure you've stopped the running DroidJoy server instance. Navigate to the Windows "_**Device Manager**_" and expand the "_**Human Interface Devices**_" branch. Right click on _**vJoy Device**_ and click disable.
 
 ![Disable DInput driver](https://raw.githubusercontent.com/grill2010/grill2010.github.io/master/images/droidJoy/help/disable_dinput.jpg)
