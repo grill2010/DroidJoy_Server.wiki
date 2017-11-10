@@ -4,17 +4,17 @@
 2. [Antivirus program](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#2-antivirus-program)
 3. [Network](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#3-network)
 4. [Bluetooth](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#4-bluetooth)
-5. [DroidJoy Server](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#5-droidjoy-server)
+5. [DroidJoy server](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#5-droidjoy-server)
 6. [Game support](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#6-game-support)
 7. [Others](https://github.com/grill2010/DroidJoy_Server/wiki/Troubleshooting#7-others)
 
 ### 1. Firewall
 
-The most common reason for connection problems is the firewall. To enable an interference-free communication you have to make an exception for the DroidJoy Server in your firewall and restart the Server afterwards. Furthermore be sure that port **4268** and **4269** are open. If you are using Bluetooth to establish a connection, be sure that your PC is set to visible.
+The most common reason for connection problems is the firewall. To enable an interference-free communication you have to make an exception for the DroidJoy server in your firewall and restart the server afterwards. Furthermore be sure that port **4268** and **4269** are open. If you are using Bluetooth to establish a connection, be sure that your PC is set to visible.
 
 ### 2. Antivirus program
 
-Sometimes your Antivirus program (Antivir, Kaspersky, Norton etc.) is blocking the network capabilities of the DroidJoy Server. You could try to make an exception for the DroidJoy Server in your Antivirus program and restart your Server afterwards.
+Sometimes your Antivirus program (Antivir, Kaspersky, Norton etc.) is blocking the network capabilities of the DroidJoy server. You could try to make an exception for the DroidJoy server in your Antivirus program and restart your server afterwards.
 
 If it doesn't work please contact the support team of you specifc Antivirus program.
 
@@ -26,13 +26,13 @@ If you have some problems with your WiFi and your Bluetooth you can either creat
 
 ### 4. Bluetooth
 
-The DroidJoy Sever is using an API from [32feet](https://github.com/inthehand/32feet) to enable Bluetooth communication. Unfortunately, there are several Bluetooth vendors on the market and not all of them are supported by the API. If the DroidJoy Server will not be accessible via Bluetooth, it will be shown in the DroidJoy Server _Home Tab_.
+The DroidJoy Sever is using an API from [32feet](https://github.com/inthehand/32feet) to enable Bluetooth communication. Unfortunately, there are several Bluetooth vendors on the market and not all of them are supported by the API. If the DroidJoy server will not be accessible via Bluetooth, it will be shown in the DroidJoy server _Home Tab_.
 
 Please be sure that you have enabled Bluetooth on your PC and check if your PC is set to visible.
 
-### 5. DroidJoy Server
+### 5. DroidJoy server
 
-If the DroidJoy Server installer gets stuck on your PC you can try to download the special manual installer package from [here](https://github.com/grill2010/DroidJoy_Server/releases). Extract the package and just follow the instructions in the README file.
+If the DroidJoy server installer gets stuck on your PC you can try to download the special manual installer package from [here](https://github.com/grill2010/DroidJoy_Server/releases). Extract the package and just follow the instructions in the README file.
 
 ### 6. Game support
 
@@ -43,7 +43,3 @@ If your game is not supporting XInput devices and you have to use the standard D
 ### 7. Others
 
 If you still have any problems, please feel free to contact me at <a href="mailto:f.grill160@gmail.com">f.grill160@gmail.com</a>. I will do my best to help you with your problem.
-
-
-
-
