@@ -20,7 +20,7 @@ If it doesn't work please contact the support team of you specifc Antivirus prog
 
 ### 3. Network
 
-If you are using WiFi, it is important that your Smartphone and your PC are registered in the same network. If not, you are not able to establish a connection.
+If you are using WiFi, it is important that your Smartphone and your PC are registered on the same network. If not, you are not able to establish a connection.
 
 If you have some problems with your WiFi and your Bluetooth you can either create a mobile hotspot or you can share your Smartphone's internet connection with USB tethering.
 
