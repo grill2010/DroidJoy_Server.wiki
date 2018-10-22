@@ -22,7 +22,7 @@ To control the virtual gamepads you have to download the Android DroidJoy Client
 
 ## Gamepad types
 
-There are basically two gamepad types available at the market which are DInput and XInput devices. DInput devices are generic gamepads which has to be calibrated in the game before you can use them. XInput devices are basically Xbox 360 gamepads which do not need to be calibrated.
+There are basically two gamepad types available on the market which are DInput and XInput devices. DInput devices are generic gamepads which has to be calibrated in the game before you can use them. XInput devices are basically Xbox 360 gamepads which do not need to be calibrated.
 
 Modern games and nearly all games on Steam just support XInput devices which means they do not recognize any other gamepads like DInput devices. With the new DroidJoy server you are now finally able to emulate XInput gamepads out of the box. Just go to the specific "_Gamepad_" Tab and check the "_XInput_" checkbox. Don't forget to click "_Save Config_" afterwards.
 
