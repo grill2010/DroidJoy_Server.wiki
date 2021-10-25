@@ -20,7 +20,7 @@ DroidJoy works now only on Windows PCs and you have to install the DroidJoy serv
 
 Most likely because it just supports XInput gamepads. Fortunately DroidJoy is finally able to emulate XInput gamepads out of the box. Just navigate to the specific "_Gamepad Tab_" and check the "_XInput_" checkbox. Don't forget to click "_Save Config_" afterwards.
 
-Furthermore, be sure the DroidJoy server is running when you start your game or emulator. The game may not recognize gamepads which are plugged in during its runtime. In this case, simply restart your game.
+Furthermore, be sure the DroidJoy server is running when you start your game or emulator. The game may not recognize gamepads which are plugged in/ activated during its runtime. In this case, simply restart your game.
 
 ### 3. Which games are supported?
 
@@ -30,7 +30,7 @@ Please note: DInput gamepads must be calibrated with the game you want to play a
 
 ### 4. I can't connect more than one Smartphone with the DroidJoy server, what can I do?
 
-You have most likely just configured one virtual gamepad. If you want to connect a second Smartphone navigate to another "_Gamepad Tab_" and check the "Plugged" checkbox. Don't forget to click "_Save Config_" afterwards. The maximum amount of gamepads which can be configured are four.
+You have most likely just configured one virtual gamepad. If you want to connect a second Smartphone navigate to another "_Gamepad Tab_" and activate the "Activate Input gamepad" checkbox (called "Plugged" checkbox in an older server version). Don't forget to click "_Save Config_" afterwards. The maximum amount of gamepads which can be configured are four.
 
 In general, you have to configure the same amount of gamepads as the amount of Smartphones which would like to establish a connection to the DroidJoy server.
 
